@@ -1,0 +1,255 @@
+*{
+    margin: 0;
+    padding: 0%;
+}
+
+nav{
+    display: flex;
+    padding: 1rem 2rem;
+    color: white;
+    position: absolute;
+    z-index: 1;
+    width: 90vw;
+}
+.logo>img{
+    width: 3rem;
+    height: 3rem;
+
+}
+.nav-links{
+    display: flex;
+    justify-content: space-around;
+    width: 50%;
+    margin: auto;
+}
+
+.nav-links>li{
+    list-style: none;
+}
+.nav-links>li:after{
+    content: "";
+    position: absolute;
+    left: 0;
+    display: block;
+    height: .1rem;
+    margin-top: .2rem;
+    transition: width .5s;
+    width: 0;
+
+}
+.nav-links>li:hover:after{
+    width: 100%;
+}
+
+.nav-links>li>a{
+    text-decoration: none;
+    color: white;
+    /* color: black; */
+    font-size: 17px;
+}
+
+/* .nav-links>li>a:hover{
+    text-decoration: underline;
+} */
+
+.hero{
+    width: 100%;
+    height: 100vh;
+    /* position: absolute; */
+    background:url("./assets/hero.jpg") no-repeat center ;
+    background-size:cover;
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.hero>div{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 25%;
+}
+
+.hero-img>img{
+    height: 100vh;
+    width: 100%;
+}
+
+.hero-text{
+    color: white;
+    font-size: 55px;
+    /* position: absolute;
+    top: 40%;
+    left: 30%; */
+    text-shadow: 1px 3px 6px #9da5ff;
+
+}
+.hero-button{
+    height: 3rem;
+    width: 30%;
+    margin: 0 auto;
+    border-radius: 17px;
+    border: none;
+    background: #858282;
+    font-size: 17px;
+    font-weight: 600;
+    color: white;
+}
+.hero-button:hover{
+    cursor: pointer;
+}
+.ripple {
+    background-position: center;
+    transition: background 0.8s;
+  }
+  .ripple:hover {
+    background: #666666 radial-gradient(circle, transparent 1%, #858282 1%) center/15000%;
+  }
+  .ripple:active {
+    background-color: #858282;
+    background-size: 100%;
+    transition: background 0s;
+  }
+
+  .blog-preview{
+    padding: 2rem 4rem;
+}
+
+.blog-preview>h1{
+    text-align: center;
+    
+}
+.blog-main{
+    width: 100%;
+    margin: 2rem 1rem;
+    /* border: 2px solid rebeccapurple; */
+    display: flex;
+    justify-content:space-between ;
+  }
+  .box-container{
+    border:1px solid rgb(128, 128, 128);
+    width: 30%;
+    border-radius: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+.box-container:hover{
+    transform: translateY(-10px);
+    box-shadow: 2px 2px 10px #9f9c9c;
+}
+
+.box-img{
+    overflow: hidden;
+}
+  .box-img>img{
+    width: 100%;
+
+    transition: transform .5s;
+    border-radius: 12px;
+    height: 10rem;
+  }
+.box-img>img:hover{
+    transform: scale(1.5);
+}
+
+
+.box-text{
+    padding: 2rem 1rem;
+}
+
+.category>h1{
+    text-align: center;
+    margin: 2rem;
+}
+.category-main{
+    padding: 1rem 4rem;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+.category-container{
+    margin-top: 2rem;
+}
+.category-title{
+    text-align: center;
+    font-size: 22px;
+    margin-top: 1rem;
+}
+.category-button{
+    background-color: #858282;
+    margin: 0 auto;
+    display: flex
+;
+    margin-bottom: 2rem;
+    padding: 1rem;
+    width: 30%;
+    align-items: center;
+    justify-content: center;
+    font-size: large;
+    color: white;
+    border: none;
+    border-radius: 25px;
+
+}
+
+.category-button:hover{
+    box-shadow:2px 2px 10px #737373;
+    cursor: pointer;
+}
+
+.suscribe{
+    padding: 2rem;
+}
+
+.suscribe>h1{
+    text-align: center;
+}
+
+.suscribe-form{
+    width: 33%;
+    margin: auto;
+    margin-top: 2rem;
+}
+.suscribe-form>form{
+    display: flex;
+    flex-direction: column;
+    
+}
+
+#name,#email{
+    height: 0rem;
+    border-radius: 14px;
+    border: 1px solid;
+    outline: none;
+    margin: 1rem;
+    font-size: 20px;
+    padding: 1rem;
+}
+
+.suscribe-button{
+    height: 2.5rem;
+    width: 30%;
+    margin: auto;
+    border: none;
+    border-radius: 12px;
+    background: gray;
+    font-size: 19px;
+    color: white;
+}
+
+.suscribe-button:hover{
+    cursor: pointer;
+    box-shadow:2px 2px 10px #737373;
+}
+footer{
+    height: 4rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+footer>img{
+    height: 3rem;
+    width: 3rem;
+    margin-left: 3rem;
+}
